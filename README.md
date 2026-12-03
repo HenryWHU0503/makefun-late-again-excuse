@@ -1,2 +1,1 @@
-# makefun-late-again-excuse
-make.fun entry for Late Again Funniest One-Line Excuse
+This is a make.fun entry, main.py will be added by Muse.
